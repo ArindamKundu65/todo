@@ -1,0 +1,137 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  min-height: 100vh;
+  color: #333;
+}
+
+.todo-container {
+  background: white;
+  width: 100%;
+  max-width: 500px;
+  padding: 25px 20px;
+  border-radius: 12px;
+  /* position: fixed; */
+
+}
+
+h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.input {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.addBtn {
+  background-color: #65b0e2;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.addBtn:hover {
+  background-color: #2980b9;
+}
+
+.btnDiv {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.btnDiv button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btnDiv button:hover {
+  background: #ecf0f1;
+}
+
+.btnDiv button.active {
+  background-color: #3498db;
+  color: white;
+}
+
+.output {
+  margin-top: 20px;
+  width: 100%;
+  max-width: 500px;
+  max-height: 50vh;
+  overflow-y: auto;
+}
+
+
+.output div {
+  padding: 10px 16px;
+  margin-bottom: 12px;
+  border-radius: 50px;   
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: blanchedalmond;
+}
+
+/* Task buttons */
+.output div button {
+  margin-left: 6px;
+  padding: 6px 10px;
+  font-size: 14px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+
+
+.output div button.doneBtn {
+  background-color: limegreen;
+  color: white;
+}
+
+.output div button.delBtn {
+  background-color: brown;
+  color: white;
+}
+
+
+.line {
+  text-decoration: line-through;
+  
+}
